@@ -1,4 +1,11 @@
-Custom Changes:
+Custom Client Changes
+Updated to include pretty much all of the Journey to Un'Goro cards
+Quests now have a little tracky thing by your character
+Taunt minions have a slightly more shield shaped shield shape
+Minions that can't be targeted by spells and hero powers have an indicator
+Other very slight visual changes maybe
+
+Custom Card Changes:
 * The Last Kaleidosaur requirements reduced from (6) to (5)
 * Lakkari Sacrifice requirements reduced from (6) to (5)
 * (Upcoming Blizz) The Caverns Below requirements increased from (4) to (5)
