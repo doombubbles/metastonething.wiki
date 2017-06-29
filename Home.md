@@ -26,3 +26,4 @@ Custom Card Changes:
 * A new Dark Iron Commander has Warsong's old effect, but nerfed Warsong is still here for the spirit of the card
 * Gladiator's Longbow has (3) Durability up from (2)
 * Shatter now reads "Freeze a minion. If it was already Frozen, destroy it."
+* Jade Idol instead shuffles 3 "Jade Relics" which cannot be shuffled again
