@@ -27,3 +27,4 @@ Custom Card Changes:
 * Gladiator's Longbow has (3) Durability up from (2)
 * Shatter now reads "Freeze a minion. If it was already Frozen, destroy it."
 * Jade Idol instead shuffles 3 "Jade Relics" which cannot be shuffled again
+* Mass Dispel costs (3) down from (4)
