@@ -3,6 +3,7 @@ Custom Client Changes
 * Quests now have a little tracky thing by your character
 * Taunt minions have a slightly more shield shaped shield shape
 * Minions that can't be targeted by spells and hero powers have an indicator
+* Secrets and Quests are now colored better
 * Other very slight visual changes maybe
 
 Custom Card Changes:
@@ -16,5 +17,11 @@ Custom Card Changes:
 * Cobra Shot now costs (4) mana down from (5) and deals (4) damage to a minion and the enemy up from (3) [I know it’s too strong but I like it]
 * Tunnel Trogg now only gains (1) attack at a time, regardless of overload
 * Flamewreathed Faceless now has (3) overload up from (2)
-
-
+* Ball of Spiders costs (5) down from (6)
+* Purify can silence enemy minions too
+* Charged Hammer is now a 3 Mana 2/3 weapon, instead of 4 Mana 2/4
+* Piranha Launcher is also now a 3 Mana 2/3, instead of a 5 Mana 2/4
+* Starfire deals (6) damage up from (5)
+* Yogg never had his nerf I'm pretty sure
+* A new Dark Iron Commander has Warsong's old effect, but nerfed Warsong is still here for the spirit of the card
+* Gladiator's Longbow has (3) Durability up from (2)
