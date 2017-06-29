@@ -25,4 +25,4 @@ Custom Card Changes:
 * Yogg never had his nerf I'm pretty sure
 * A new Dark Iron Commander has Warsong's old effect, but nerfed Warsong is still here for the spirit of the card
 * Gladiator's Longbow has (3) Durability up from (2)
-* 1. Shatter now reads "Freeze a minion. If it was already Frozen, destroy it."
+* Shatter now reads "Freeze a minion. If it was already Frozen, destroy it."
