@@ -28,3 +28,4 @@ Custom Card Changes:
 * Shatter now reads "Freeze a minion. If it was already Frozen, destroy it."
 * Jade Idol instead shuffles 3 "Jade Relics" which cannot be shuffled again
 * Mass Dispel costs (3) down from (4)
+* Power Word Tentacles costs (4) down from (5) [still not even close to Spikeridged steed value]
