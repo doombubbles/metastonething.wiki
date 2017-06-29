@@ -31,3 +31,4 @@ Custom Card Changes:
 * Power Word Tentacles now costs (4) down from (5) [still not even close to Spikeridged steed value]
 * Rafaam's Timepiece of Horror now deals (12) damage up from (10) [I mean come on Blizz]
 * Avenging Wrath now costs (5) down from (6)
+* Spreading Madness now deals (7) damage randomly to all MINIONS instead of (9) damage for all CHARACTERS
