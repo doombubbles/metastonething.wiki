@@ -32,3 +32,4 @@ Custom Card Changes:
 * Rafaam's Timepiece of Horror now deals (12) damage up from (10) [I mean come on Blizz]
 * Avenging Wrath now costs (5) down from (6)
 * Spreading Madness now deals (7) damage randomly to all MINIONS instead of (9) damage for all CHARACTERS
+* Starving Buzzard is now a (4) Mana 2/2 from a (5) Mana 3/2
