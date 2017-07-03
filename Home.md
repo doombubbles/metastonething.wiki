@@ -4,6 +4,7 @@ Custom Client Changes
 * Taunt minions have a slightly more shield shaped shield shape
 * Minions that can't be targeted by spells and hero powers have an indicator
 * Secrets and Quests are now colored better
+* Added different hero and hero power icons beyond the base ones
 * Other very slight visual changes maybe
 
 Custom Card Changes:
