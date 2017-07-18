@@ -5,6 +5,7 @@ Custom Client Changes
 * Minions that can't be targeted by spells and hero powers have an indicator
 * Secrets and Quests are now colored better
 * Added different hero and hero power icons beyond the base ones
+* Poisonous, Trigger effects, Lifesteal and Immune all have visual indicators now
 * Other very slight visual changes maybe
 
 Custom Card Changes:
