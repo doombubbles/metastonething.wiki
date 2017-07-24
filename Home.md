@@ -16,7 +16,6 @@ Custom Card Changes:
 * Flamewreathed Faceless now has (3) overload up from (2)
 * Piranha Launcher is also now a 3 Mana 2/3, instead of a 5 Mana 2/4
 * Yogg never had his nerf I'm pretty sure
-* A new Dark Iron Commander has Warsong's old effect, but nerfed Warsong is still here for the spirit of the card
 * Shatter now reads "Freeze a minion. If it was already Frozen, destroy it."
 * Jade Idol now instead shuffles 3 "Jade Relics" which cannot be shuffled again
 * Rafaam's Timepiece of Horror now deals (12) damage up from (10) [I mean come on Blizz]
