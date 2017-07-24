@@ -22,3 +22,7 @@ Custom Card Changes:
 * Spreading Madness now deals (7) damage randomly to all MINIONS instead of (9) damage for all CHARACTERS
 * Starving Buzzard is now a (4) Mana 2/2 from a (5) Mana 3/2
 * Tar Lurker now has (8) Health up from (7) [The pattern!]
+
+Oddly Familiar New Cards:
+* Dark Iron Commander: 3 Mana 2/3 Warrior Epic, "Whenever you summon a minion with 3 attack or less, give it charge."
+* Fel Giant: 20 Mana 8/8 Warlock Epic, "Costs (1) less for each damage your hero has taken."
