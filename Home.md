@@ -15,11 +15,9 @@ Custom Card Changes:
 * Tunnel Trogg now only gains (1) attack at a time, regardless of overload
 * Flamewreathed Faceless now has (3) overload up from (2)
 * Piranha Launcher is also now a 3 Mana 2/3, instead of a 5 Mana 2/4
-* Yogg never had his nerf I'm pretty sure
 * Shatter now reads "Freeze a minion. If it was already Frozen, destroy it."
 * Jade Idol now instead shuffles 3 "Jade Relics" which cannot be shuffled again
 * Rafaam's Timepiece of Horror now deals (12) damage up from (10) [I mean come on Blizz]
-* Spreading Madness now deals (7) damage randomly to all MINIONS instead of (9) damage for all CHARACTERS
 * Starving Buzzard is now a (4) Mana 2/2 from a (5) Mana 3/2
 * Tar Lurker now has (8) Health up from (7) [The pattern!]
 
