@@ -12,8 +12,6 @@ Custom Card Changes:
 * The Last Kaleidosaur requirements reduced from (6) to (5)
 * Lakkari Sacrifice requirements reduced from (6) to (5)
 * Barnabus the Stomper now has Taunt
-* Tunnel Trogg now only gains (1) attack at a time, regardless of overload
-* Flamewreathed Faceless now has (3) overload up from (2)
 * Piranha Launcher is also now a 3 Mana 2/3, instead of a 5 Mana 2/4
 * Shatter now reads "Freeze a minion. If it was already Frozen, destroy it."
 * Jade Idol now instead shuffles 3 "Jade Relics" which cannot be shuffled again
