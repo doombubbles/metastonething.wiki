@@ -1,5 +1,5 @@
 Custom Client Changes
-* Updated to include pretty much all of the Journey to Un'Goro cards
+* All Ungoro and Frozen Throne cards
 * Quests now have a little tracky thing by your character
 * Taunt minions have a slightly more shield shaped shield shape
 * Minions that can't be targeted by spells and hero powers have an indicator
